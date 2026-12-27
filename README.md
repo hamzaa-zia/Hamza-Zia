@@ -1,105 +1,152 @@
-# Hey, I'm Hamza Hasan Zia 👋
+# Hi, I'm Hamza Hasan Zia 👋
 
-Welcome to my GitHub profile! 🚀  
-I am an AI/ML learner, aspiring Cloud Engineer, a enthusiast who enjoys learning by building, exploring new technologies, and improving step by step.
-I am focused on understanding how modern applications are developed, analyzed, documented, and prepared for cloud-native environments. My main goal is to keep growing in AI/ML, data analysis, cloud engineering, and practical software development.
+### Aspiring Cloud Security Engineer | DevSecOps | Cybersecurity
 
----
+I'm a Computer Science student at **Sir Syed University of Engineering & Technology (SSUET)**, interested in securing cloud infrastructure, automating security practices, and building reliable cloud-native environments.
 
-## 🚀 About Me
+My primary focus is **Cloud Security, DevSecOps, and Cybersecurity**. I enjoy learning through hands-on projects involving secure CI/CD pipelines, containerized environments, security monitoring, and threat intelligence.
 
-- 🤖 Interested in **Artificial Intelligence and Machine Learning**
-- 📊 Learning **data analysis, visualization, and Python-based workflows**
-- ☁️ Exploring **Cloud Engineering and cloud-native environments**
-- 🐳 Learning **Docker** for containerizing applications
-- ⚙️ Learning **Kubernetes** for managing containerized workloads
-- 🌐 Interested in **backend APIs**
-- 🧠 I enjoy solving problems, improving workflows, and understanding how things work behind the scenes
-- 📝 I like keeping my work clean, documented, and easy to understand
+Currently, I'm gaining industry exposure as an **Information Security Intern at Raqami Islamic Digital Bank**, where I'm exploring security operations, vulnerability assessment, SIEM architecture, and application security.
 
 ---
 
-## 💼 Professional Summary
+## 🎯 Professional Interests
 
-I am currently building my foundation across AI/ML, data analysis, and Cloud Engineering. I enjoy working with technologies that help turn ideas into practical solutions, whether that means analyzing data, building backend logic, or learning how applications run in cloud-native environments.
+- ☁️ Cloud Computing & Cloud Security
+- 🔐 DevSecOps & Secure CI/CD Pipelines
+- 🛡️ Cybersecurity & Infrastructure Security
+- 🔍 Application Security & Static Application Security Testing (SAST)
+- 📊 Security Operations Center (SOC) & SIEM
+- 🐳 Container Security & Kubernetes
+- ⚙️ Security Automation & Vulnerability Assessment
 
-My learning approach is simple: understand the concept, practice it through real work, improve the result, and document the process clearly. I believe good technical work should not only function well but also be easy to explain and maintain.
+## 🛠️ Technical Skills
 
----
-
-## 🛠️ Tools & Technologies I’m Learning
-
-- `Python` 🐍  
-  Used for scripting, data analysis, automation, and learning AI/ML workflows.
-
-- `pandas`  
-  Used to read, clean, inspect, and analyze structured data such as CSV files.
-
-- `NumPy`  
-  Used for numerical operations and array-based calculations.
-
-- `Matplotlib`  
-  Used to create basic charts and visualizations.
-
-- `Seaborn`  
-  Used to create cleaner and more readable statistical visualizations.
-
-- `Jupyter Notebook`  
-  Used for interactive learning, testing code, analyzing data, and visualizing results step by step.
-
-- `MongoDB`  
-  Used to store application data in a flexible NoSQL database.
-
-- `Docker` 🐳  
-  Used to package applications with their dependencies so they can run consistently in different environments.
-
-- `Kubernetes` ⚙️  
-  Used to manage, scale, and organize containerized applications.
-
-- `GitHub`  
-  Used to manage repositories, document work, and present my learning journey professionally.
+| Domain | Technologies & Concepts |
+|---|---|
+| Cloud | AWS, Cloud Computing, Cloud Security |
+| DevSecOps | Jenkins, SonarQube, SAST, CI/CD, Git |
+| Containers & Orchestration | Docker, Docker Compose, Kubernetes |
+| Operating Systems | Linux |
+| Cybersecurity | SIEM, SOC, EDR/XDR, SOAR, VAPT, Threat Intelligence |
+| Networking | TCP/IP, IP Subnetting, OSI Model, Network Protocols |
+| Programming | Python |
+| AI/ML | Machine Learning, LLM Fine-Tuning, RAG, Agentic AI |
+| Testing | Postman, JMeter, QA Automation |
 
 ---
 
-## 🔄 How I Learn & Work
+## 🚀 Featured Projects
 
-1. Understand the topic or problem.
-2. Break it into smaller parts.
-3. Practice with tools, code, or examples.
-4. Test the result and find what can be improved.
-5. Document the workflow in a clean and simple way.
-6. Keep improving through feedback and hands-on practice.
+### 🔐 DevSecOps CI/CD Pipeline – Automated SAST with SonarQube
+
+**Technologies:** GitHub, Jenkins, SonarQube, SonarScanner, Docker Compose, PostgreSQL
+
+Built a CI/CD pipeline integrating automated Static Application Security Testing (SAST) into the software development workflow.
+
+- Integrated Jenkins with SonarQube for automated source-code analysis.
+- Configured SonarScanner to analyze Python code.
+- Explored Quality Gates and automated security policies.
+- Worked with Docker Compose to manage the supporting infrastructure.
+
+🔗 [View Repository](https://github.com/hamzaa-zia/SAST-Project)
+
+### 🛡️ Wazuh + MISP Threat Intelligence Integration Lab
+
+**Technologies:** Wazuh, MISP, Docker, Linux, REST API, Python
+
+Built a learning-focused security monitoring lab integrating Wazuh with MISP for threat intelligence enrichment.
+
+- Deployed Wazuh and MISP using Docker-based environments.
+- Integrated MISP threat intelligence through its REST API.
+- Configured custom Wazuh rules to detect known IP and URL indicators of compromise (IOCs).
+- Tested security alerts and threat intelligence matching through the Wazuh dashboard.
+- Worked with API authentication, TLS certificates, Docker networking, and persistent configuration.
+
+### ⚙️ Snyk DevSecOps Security Pipeline – In Planning
+
+**Planned Technologies:** GitHub Actions, Snyk, Gitleaks, Python, Gemini API
+
+A planned security automation project focused on integrating multiple security checks into a GitHub Actions workflow.
+
+- Planned SAST, Software Composition Analysis (SCA), Infrastructure as Code (IaC), and secrets scanning.
+- Designed security policies and automated pass/fail gates.
+- Planned structured security reports and artifact integrity verification.
+
+*This project is currently in the architecture and planning stage.*
+
+### ☁️ Kubernetes & Istio Lab
+
+**Technologies:** Kubernetes, k3s, Istio, Docker, Prometheus, Grafana, Kiali
+
+A hands-on cloud-native infrastructure lab focused on container orchestration and service mesh concepts.
+
+- Deployed applications on a local Kubernetes environment using k3s.
+- Explored Istio service mesh capabilities.
+- Configured observability using Prometheus, Grafana, and Kiali.
+- Practiced managing containerized workloads and monitoring application services.
+
+---
+
+## 🤖 Additional AI/ML Projects
+
+I also explore AI/ML technologies and Python-based workflows through practical projects.
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Mental Health Support Chatbot](https://github.com/hamzaa-zia/Mental-Health-Chatbot-Fine-Tuned) | Fine-tuned a Mistral 7B-based chatbot using QLoRA, with dataset preparation and safety handling. | Python, Mistral 7B, QLoRA, Hugging Face, Streamlit |
+| [Gaming Knowledge RAG Chatbot](https://github.com/hamzaa-zia/Gaming-Knowledge-RAG-Chatbot) | Built a conversational chatbot using local semantic retrieval, FAISS, and optional Gemini generation. | Python, RAG, FAISS, Streamlit |
+| [Telco Customer Churn ML Pipeline](https://github.com/hamzaa-zia/Telco-Customer-Churn-ML-Pipeline) | Developed an end-to-end ML pipeline with feature engineering, model tuning, and prediction outputs. | Python, Pandas, Scikit-learn |
+
+---
+
+## 💼 Professional Experience
+
+**Information Security Intern — Raqami Islamic Digital Bank**  
+*November 2026 – Present | Onsite*
+
+- Built a DevSecOps pipeline integrating Jenkins and SonarQube for automated SAST.
+- Gained exposure to SOC operations, SIEM architecture, EDR/XDR, and SOAR.
+- Studied network security, Active Directory, and incident response.
+
+**QA (Manual & Automation) Intern — 10Pearls Pakistan**  
+*November 2026 – Present | Remote*
+
+- Worked on requirement analysis, user stories, and Gherkin-based acceptance criteria.
+- Documented defect scenarios and performed manual testing.
+- Practiced API testing using Postman and performance testing using JMeter.
+
+---
+
+## 🎓 Education & Certifications
+
+**Bachelor of Science in Computer Science**  
+Sir Syed University of Engineering & Technology (SSUET)  
+2023 – 2027 (Expected)
+
+**Certifications:**
+- PITP – Cloud Computing, Certificate of Competence | NED Academy, NED University
+- Agentic AI Foundations Associate
+- CCNA – Introduction to Networks
 
 ---
 
 ## 🌱 Currently Learning
 
-- AI/ML fundamentals
-- Python for data analysis
-- Data visualization
-- Backend APIs 
-- Cloud Engineering fundamentals
-- Cloud-native application concepts
-- Docker containerization
-- Kubernetes workload management
-- Professional GitHub documentation
+- AWS Cloud Infrastructure & Security
+- DevSecOps Practices and Security Automation
+- Kubernetes and Cloud-Native Security
+- SIEM and SOC Operations
 
 ---
 
-## 🎯 Current Goals
+## 📫 Connect With Me
 
-- Grow as an aspiring Cloud Engineer
-- Build a strong foundation in AI/ML and data analysis
-- Improve my Python and problem-solving skills
-- Understand cloud-native application workflows
-- Learn how Docker and Kubernetes are used in real development environments
-- Keep improving my GitHub profile and technical documentation
+- **LinkedIn:** [linkedin.com/in/hamza-hasan-zia](https://www.linkedin.com/in/hamza-hasan-zia/)
+- **GitHub:** [github.com/hamzaa-zia](https://github.com/hamzaa-zia)
+- **Email:** hamzahassanzia@gmail.com
+- **Location:** Karachi, Pakistan
 
 ---
 
-## 🤝 Let's Connect
-
-- LinkedIn: www.linkedin.com/in/hamza-hasan-zia
-- Email: hamzahassanzia@gmail.com
-
-Thanks for visiting my profile! ✨
+*Learning by building, securing by understanding, and improving through hands-on experience.*
